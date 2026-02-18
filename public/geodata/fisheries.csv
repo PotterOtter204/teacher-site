@@ -1,0 +1,20 @@
+name,type,province,latitude,longitude,species
+Lunenburg,commercial fishing,NS,44.38,-64.32,lobster and groundfish
+Yarmouth,commercial fishing,NS,43.84,-66.12,lobster
+Canso,commercial fishing,NS,45.34,-61.0,crab and shrimp
+Shippagan,commercial fishing,NB,47.74,-64.72,crab and shrimp
+Caraquet,commercial fishing,NB,47.79,-64.95,herring and crab
+St. John's,commercial fishing,NL,47.56,-52.71,shrimp and crab
+Grand Bank,commercial fishing,NL,47.1,-55.75,shrimp and crab
+Bonavista,commercial fishing,NL,48.65,-53.11,shrimp and crab
+Channel-Port aux Basques,commercial fishing,NL,47.58,-59.14,groundfish
+Prince Rupert,commercial fishing,BC,54.31,-130.33,salmon and halibut
+Ucluelet,commercial fishing,BC,48.94,-125.55,salmon and groundfish
+Campbell River,commercial fishing,BC,50.02,-125.24,salmon
+Port Hardy,commercial fishing,BC,50.72,-127.5,salmon and herring
+Tofino,commercial fishing,BC,49.15,-125.9,crab and prawns
+Gimli,freshwater fishing,MB,50.63,-96.99,walleye and whitefish
+Selkirk,freshwater fishing,MB,50.15,-96.88,walleye and catfish
+Port Dover,freshwater fishing,ON,42.78,-80.2,perch and walleye
+Tobermory,freshwater fishing,ON,45.23,-81.64,whitefish and trout
+La Ronge,freshwater fishing,SK,55.1,-105.29,walleye and northern pike

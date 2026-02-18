@@ -1,26 +1,43 @@
 @import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
 
 :root {
   --background: #ffffff;
   --foreground: #171717;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Leaflet full-screen helpers */
+.map-container {
+  width: 100%;
+  height: 100%;
+}
+
+/* Flash overlays for quiz */
+.quiz-flash-correct {
+  position: fixed;
+  inset: 0;
+  background: rgba(34, 197, 94, 0.25);
+  pointer-events: none;
+  z-index: 1000;
+  animation: flash-fade 1.5s ease-out forwards;
+}
+
+.quiz-flash-incorrect {
+  position: fixed;
+  inset: 0;
+  background: rgba(239, 68, 68, 0.25);
+  pointer-events: none;
+  z-index: 1000;
+  animation: flash-fade 3s ease-out forwards;
+}
+
+@keyframes flash-fade {
+  0% { opacity: 1; }
+  100% { opacity: 0; }
 }

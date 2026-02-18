@@ -1,0 +1,53 @@
+name,type,province,latitude,longitude,status
+Brucejack,gold,BC,56.48,-130.22,active
+Copper Mountain,gold,BC,49.33,-120.53,active
+Gibraltar,copper,BC,52.53,-122.29,active
+Highland Valley,copper,BC,50.49,-121.05,active
+Flin Flon,copper-zinc,MB,54.77,-101.84,closed
+Lalor Lake,copper-zinc,MB,54.87,-100.13,active
+Thompson (T-1 and T-3),nickel,MB,55.72,-97.84,active
+Bathurst,lead-zinc,NB,47.62,-65.65,closed
+Carol Lake,iron ore,NL,53.04,-66.94,active
+DSO (3 and 4),iron ore,NL,54.89,-67.08,active
+Scully,iron ore,NL,52.91,-66.91,active
+Voisey’s Bay,nickel,NL,56.33,-62.09,active
+Diavik,diamonds,NT,64.5,-110.27,closed
+Ekati,diamonds,NT,64.72,-110.62,active
+Gahcho Kué,diamonds,NT,63.45,-109.21,active
+Pine Point,lead-zinc,NT,60.83,-114.47,closed
+Amaruq,gold,NU,65.02,-96.07,active
+Mary River,iron ore,NU,71.34,-78.56,active
+Meadowbank,gold,NU,65.02,-96.07,active
+Detour Lake,gold,ON,50.02,-79.72,active
+Hemlo (Williams),gold,ON,48.7,-85.92,active
+Kidd Creek,copper-zinc,ON,48.69,-81.37,active
+McCreedy West,nickel,ON,46.64,-81.4,active
+Musselwhite,gold,ON,52.61,-90.36,active
+Porcupine,gold,ON,48.46,-81.24,active
+Red Lake,gold,ON,51.05,-93.73,active
+Sudbury,nickel,ON,46.49,-81.01,active
+Victor Mine,diamonds,ON,52.92,-82.43,closed
+Bloom Lake,iron ore,QC,52.84,-67.28,active
+Canadian Malartic,gold,QC,48.12,-78.13,active
+DSO (Goodwood),iron ore,QC,55.1,-67.35,active
+Fire Lake,iron ore,QC,52.35,-67.36,active
+LaRonde,copper-zinc,QC,48.25,-78.43,active
+Mont-Wright,iron ore,QC,52.76,-67.33,active
+Nunavik Nickel,nickel,QC,61.42,-74.14,active
+Raglan,nickel,QC,61.69,-73.67,active
+Schefferville,iron ore,QC,54.80,-66.82,closed
+Thetford Mines,minerals,QC,46.09,-71.3,closed
+Allan,potash,SK,51.93,-106.07,active
+Belle Plaine,potash,SK,50.44,-105.18,active
+Bethune,potash,SK,50.63,-105.26,active
+Cigar Lake,uranium,SK,58.07,-104.54,active
+Cory,potash,SK,52.09,-106.86,active
+Esterhazy (K-3),potash,SK,50.66,-101.85,active
+Key Lake,uranium,SK,57.21,-105.65,active
+Lanigan,potash,SK,51.85,-105.21,active
+McArthur River,uranium,SK,57.76,-105.05,active
+McClean Lake,uranium,SK,58.35,-103.84,active
+Patience Lake,potash,SK,52.09,-106.38,active
+Rocanville,potash,SK,50.47,-101.54,active
+Vanscoy,potash,SK,52.01,-107.08,active
+Keno Hill Silver District,lead-zinc,YT,63.92,-135.48,active

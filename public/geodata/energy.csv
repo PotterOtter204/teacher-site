@@ -1,0 +1,45 @@
+name,production_type,province,latitude,longitude
+Pembina,conventional oil,AB,53.02,-114.95
+Viking-Kinsella,conventional oil,AB,53.07,-111.25
+Hebron,conventional oil,NL,46.5,-48.48
+Hibernia,conventional oil,NL,46.76,-48.78
+Terra Nova,conventional oil,NL,46.48,-48.47
+Weyburn,conventional oil,SK,49.4,-103.78
+Mica,hydro,BC,52.08,-118.57
+Peace Canyon,hydro,BC,55.98,-121.99
+Revelstoke,hydro,BC,51.05,-118.19
+WAC Bennett Dam,hydro,BC,55.98,-121.99
+Kettle,hydro,MB,56.38,-94.63
+Limestone,hydro,MB,56.51,-94.11
+Churchill Falls,hydro,NL,53.53,-63.97
+Sir Adam Beck 1,hydro,ON,43.15,-79.04
+Sir Adam Beck 2,hydro,ON,43.15,-79.04
+Beauharnois,hydro,Qu,45.31,-73.91
+Jean-Lesage (Manic-2),hydro,Qu,49.32,-68.35
+La Grande-1,hydro,Qu,53.73,-78.57
+La Grande-2-A,hydro,Qu,53.78,-77.55
+La Grande-3,hydro,Qu,53.73,-75.99
+La Grande-4,hydro,Qu,53.89,-73.47
+Manic-1,hydro,Qu,49.19,-68.33
+Manic-5,hydro,Qu,50.64,-68.73
+Manic-5-PA,hydro,Qu,50.65,-68.74
+René-Lévesque (Manic-3),hydro,Qu,49.74,-68.59
+Robert-Bourassa,hydro,Qu,53.78,-77.53
+Horizon (CNRL),natural gas,AB,57.34,-111.76
+Northern Montney,natural gas,BC,56.57,-122.11
+Sable Island (offshore gas),natural gas,NS,43.99,-59.74
+Point Lepreau,nuclear,NB,45.07,-66.45
+Bruce A,nuclear,ON,44.34,-81.57
+Bruce B,nuclear,ON,44.32,-81.6
+Darlington,nuclear,ON,43.87,-78.72
+Pickering A,nuclear,ON,43.81,-79.07
+Pickering B,nuclear,ON,43.81,-79.06
+CNRL Horizon,oil sands,AB,57.34,-111.77
+Fort Hills,oil sands,AB,57.39,-111.57
+Kearl,oil sands,AB,57.4,-111.07
+Syncrude Mildred Lake,oil sands,AB,52.89,-118.06
+Blackspring Ridge,wind,AB,50.15,-112.82
+Armow,wind,ON,44.2,-81.46
+Cedar Point,wind,ON,43.08,-82.05
+Grand Renewable Energy Park,wind,ON,42.88,-79.79
+South Kent,wind,ON,42.35,-82.11
