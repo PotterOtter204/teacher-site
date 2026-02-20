@@ -127,6 +127,15 @@ export default function HomePage() {
               Continue
             </button>
           </form>
+          <div className="mt-6 pt-6 border-t border-slate-200 text-center">
+            <p className="text-slate-400 text-sm mb-3">or</p>
+            <button
+              onClick={() => router.push('/practice/canada-geo-v1')}
+              className="text-blue-600 hover:text-blue-700 font-medium text-sm transition-colors"
+            >
+              Practice Canada Geography Quiz
+            </button>
+          </div>
         </div>
       </div>
     );
@@ -170,6 +179,12 @@ export default function HomePage() {
             className="bg-green-600 hover:bg-green-700 text-white font-semibold px-5 py-2.5 rounded-lg transition-colors"
           >
             Canada Geography Quiz
+          </button>
+          <button
+            onClick={() => router.push('/practice/canada-geo-v1')}
+            className="border border-green-300 text-green-700 hover:bg-green-50 font-semibold px-5 py-2.5 rounded-lg transition-colors"
+          >
+            Practice Quiz
           </button>
         </div>
 
